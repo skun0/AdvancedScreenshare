@@ -1,0 +1,13 @@
+name: Screenshare
+main: screenshare.Main
+version: 1.0
+author: Skuno
+description: A Minecraft plugin that allows staff members to perform screenshares.
+
+
+commands:
+  screenshare:
+    description: Main screenshare command
+    usage: /ss <Player|SetSpawn>
+    aliases: [ss]
+    permission: screenshare.use
